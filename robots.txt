@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arewaknowledgehub.com/sitemap.xml
